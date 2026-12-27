@@ -1,1 +1,3 @@
-# Hi there, I'm Joshua and i build cool things👋
+<p align="center">
+  <img src="./profile-banner.svg" alt="joshua." width="100%">
+</p>
